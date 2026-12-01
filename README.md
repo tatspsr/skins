@@ -1,10 +1,10 @@
 std:
 
-https://drive.google.com/file/d/1l3sWyvPQayCu8ICezT2IZTs8vpvSOi4G/view?usp=sharing
+https://drive.google.com/file/d/1aLSpoeNhcYb-hWAMOJJLFWvKh1x-d4Rb/view?usp=sharing
 
 mania:
 
-https://drive.google.com/file/d/1T_jBWXGK_BSFNf-sqfgyoUUp1A5QFGK-/view?usp=sharing
+https://drive.google.com/file/d/1Q7-8qXBtZ4aDNWguYJQgPECdR9IZCN8L/view?usp=sharing
 
 maniac:
 
